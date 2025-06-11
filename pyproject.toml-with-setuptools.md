@@ -1,8 +1,3 @@
-Sure! Here’s a clean, well-structured `README-style` `.md` document explaining everything clearly and professionally — no emojis, just straight-to-the-point documentation-style writing:
-
----
-
-```markdown
 # Understanding `pyproject.toml` and Python Packaging
 
 Packaging your Python application correctly will make your project cleaner, your imports more predictable, and your life easier—especially when using tools like `pip install -e` or when working with test runners like `pytest`.
@@ -14,16 +9,14 @@ Packaging your Python application correctly will make your project cleaner, your
 Suppose you're working on a project and you place your main code inside a folder named `src`. You might end up with a structure like:
 
 ```
-
-project\_root/
+project_root/
 ├── src/
 │   └── App/
-│       └── **init**.py
+│       └── __init__.py
 ├── run.py
 ├── pyproject.toml
 └── README.md
-
-````
+```
 
 Now, when you run `python run.py` from the `project_root`, Python adds the root directory to `sys.path`, **but not the `src` directory**.
 
@@ -31,7 +24,7 @@ This means when you write:
 
 ```python
 from App import create_app
-````
+```
 
 Python raises an `ImportError`, because it doesn't see `App` in the current path—it’s hidden inside `src`.
 
@@ -96,10 +89,3 @@ By following this layout:
 * Your imports are reliable.
 * Your environment is easier to manage.
 * Your application is ready to scale.
-
-```
-
----
-
-Let me know if you want to add sections for `pytest`, Flask blueprints, or even test configuration like `pytest.ini`!
-```

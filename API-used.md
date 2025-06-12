@@ -20,11 +20,3 @@ To use this API, you must:
 1. [Sign up for a free account on RapidAPI](https://rapidapi.com).
 2. Subscribe to the **Email Breach Search** API.
 3. Retrieve your `X-RapidAPI-Key` and `X-RapidAPI-Host` from the dashboard.
-
----
-
-## 📬 Endpoint
-
-### `GET /`
-
-**Base URL:**

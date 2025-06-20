@@ -12,7 +12,7 @@ So, after setting up my **isolated user** on my Raspberry Pi, I made sure that t
 
 Why did I even use Cloudflare Tunnel?
 
-Because I’m running a physical backend server (the Pi), and this method is honestly better and more modern than opening ports through the router. **Port forwarding exposes your internal network**, and if someone gets in through that port, you’re cooked. But a Cloudflare tunnel does the opposite — it creates an **outbound connection** from your Pi to Cloudflare's edge, so **no open ports at all on the network**. The tunnel **proxies the traffic back inward** to your container like a reverse proxy.
+Because I’m running a physical backend server (the Pi), and this method is honestly better and more modern than opening ports through the router. **Port forwarding exposes your internal network**, and if someone gets in through that port. But a Cloudflare tunnel does the opposite — it creates an **outbound connection** from your Pi to Cloudflare's edge, so **no open ports at all on the network**. The tunnel **proxies the traffic back inward** to your container like a reverse proxy.
 
 Bonus:
 

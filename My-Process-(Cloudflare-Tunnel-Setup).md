@@ -157,7 +157,7 @@ That gave me:
 ```
 armv7l
 ```
-
+(https://stackoverflow.com/questions/78637225/can-i-build-arm32-docker-files-with-dockerhub#:~:text=Note%20I%20am,linux/arm/v7)
 Then I tested 64-bit:
 
 ```bash
